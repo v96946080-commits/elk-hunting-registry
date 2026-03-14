@@ -1,0 +1,1 @@
+# elk-hunting-registry
